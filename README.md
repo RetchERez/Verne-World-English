@@ -6,6 +6,8 @@ English translation patch for **Verne World** (Super Famicom, Banpresto, 1995): 
 
 Requires your own original Japanese ROM, Verne World (Japan). No game files are included.
 
+**Spanish / Español:** [Verne World - Traducción al español](https://github.com/RetchERez/Verne-World-Spanish)
+
 This is a machine translation using Claude, AI-directed by Retch.
 
 ## Screenshots
