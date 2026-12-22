@@ -21,7 +21,7 @@ This is a machine translation using Claude, AI-directed by Retch.
 
 ```
 VERNE WORLD (SUPER FAMICOM) - ENGLISH TRANSLATION
-English Translation Patch | v1.0 | 2026-11-17
+English Translation Patch | v1.0 | 2026-12-21
 
 This ZIP contains a BPS patch and this README only. No ROM, patched ROM,
 save file or emulator is included. You need your own copy of the game.
@@ -53,14 +53,14 @@ SOURCE ROM (required, not included)
 
 PATCHED ROM (what you should get)
   Size:    4,194,304 bytes (32 Mbit, expanded LoROM)
-  CRC32:   d80a6d5c
-  SHA-1:   da64a71aafdeb7b5ad340c9355bc2446224d0ff4
-  SHA-256: d539161bf07ed2d26b51ab31aafcef72697a8f5b21b57f4a51e228ca654f45d4
+  CRC32:   d4199b8d
+  SHA-1:   c919b78dee7641e34c7564b1fa19da14ee9e4d34
+  SHA-256: 1a8f45abf9df9f60a62d9cd0cdf7518470decaca7f80c2a8b714ae652afb4146
 
 PATCH FILE
-  VerneWorld_EN_v1.0.bps (256,720 bytes)
-  SHA-1:   ecbed0d27a3cb8d11c94467b297fe892ecf3778e
-  SHA-256: 5255817f8417134149bad9946cc7d95525cb6dac80a9b35856ac7f221ebb3a95
+  VerneWorld_EN_v1.0.bps (256,721 bytes)
+  SHA-1:   ddbdbd57599a616881e859dbd5e3a7fca5eb5523
+  SHA-256: bfacd1d3753deaf9eb2c7c83d390c9387012231cb0029a406e20ff3055e40a55
 (No CRC32 is listed for the .bps: a BPS file ends with its own CRC32, so
 the CRC32 of any intact BPS file is always 2144df1c. Use SHA-1/SHA-256.)
 The ZIP also stores a standard CRC32 for each file it contains.
@@ -235,6 +235,8 @@ CHANGELOG
   - Speaker name plates with proportional spacing and full names.
   - Portraits, colours and name plates change in the same frame when the
     speaker changes (the original could show a wrong face for one frame).
+  - Tighter lower-case j in the dialogue font, and the Library menu lines fit
+    their panels.
 
 CREDITS
   Translation, hacking and tools: RetchERezzed
@@ -249,5 +251,5 @@ CREDITS
 PATCH-ONLY RELEASE: never distribute the original or patched ROM. Share
 this ZIP or the patch file only. Please support the original game.
 
-Build: git bb28a7cf81f8, tools/build.py
+Build: git 0ef287cf8f4f, tools/build.py
 ```
