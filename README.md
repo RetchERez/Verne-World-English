@@ -1,8 +1,10 @@
-# Verne World - English Translation v1.0
+# Verne World - English Translation v1.1
 
 English translation patch for **Verne World** (Super Famicom, Banpresto, 1995): all story dialogue, the Host Guide, menus, items, battles, name entry, the title logo and the staff credits
 
-**Download:** [VerneWorld_English_v1.0.zip](VerneWorld_English_v1.0.zip) (one BPS patch plus README.txt)
+**Download:** [VerneWorld_English_v1.1.zip](VerneWorld_English_v1.1.zip) (one BPS patch plus README.txt)
+
+Previous version: [VerneWorld_English_v1.0.zip](VerneWorld_English_v1.0.zip)
 
 Requires your own original Japanese ROM, Verne World (Japan). No game files are included.
 
@@ -21,7 +23,7 @@ This is a machine translation using Claude, AI-directed by Retch.
 
 ```
 VERNE WORLD (SUPER FAMICOM) - ENGLISH TRANSLATION
-English Translation Patch | v1.0 | 2026-12-21
+English Translation Patch | v1.1 | 2026-12-21
 
 This ZIP contains a BPS patch and this README only. No ROM, patched ROM,
 save file or emulator is included. You need your own copy of the game.
@@ -41,7 +43,7 @@ QUICK START
 1. Extract this ZIP. Keep README.txt for reference.
 2. Supply your own clean, HEADERLESS Japanese ROM (see SOURCE ROM below).
    Check its SHA-1 or CRC32 before patching.
-3. Apply VerneWorld_EN_v1.0.bps with one of the tools under HOW TO PATCH.
+3. Apply VerneWorld_EN_v1.1.bps with one of the tools under HOW TO PATCH.
 4. Check the patched ROM against PATCHED ROM below, then play.
 
 SOURCE ROM (required, not included)
@@ -58,7 +60,7 @@ PATCHED ROM (what you should get)
   SHA-256: 1a8f45abf9df9f60a62d9cd0cdf7518470decaca7f80c2a8b714ae652afb4146
 
 PATCH FILE
-  VerneWorld_EN_v1.0.bps (256,721 bytes)
+  VerneWorld_EN_v1.1.bps (256,721 bytes)
   SHA-1:   ddbdbd57599a616881e859dbd5e3a7fca5eb5523
   SHA-256: bfacd1d3753deaf9eb2c7c83d390c9387012231cb0029a406e20ff3055e40a55
 (No CRC32 is listed for the .bps: a BPS file ends with its own CRC32, so
@@ -71,12 +73,12 @@ headered ROM is reported instead of silently producing a broken game.
 
 Floating IPS (Flips), Windows/Linux:
   1. Open Flips and choose "Apply Patch".
-  2. Select VerneWorld_EN_v1.0.bps, then your clean Japanese ROM.
+  2. Select VerneWorld_EN_v1.1.bps, then your clean Japanese ROM.
   3. Save the result with a new name, e.g. "Verne World (English).sfc".
   If Flips says the patch is not intended for this ROM, stop: do not
   force it. Check the SOURCE ROM hashes and the header section below.
   Command line:
-    flips --apply VerneWorld_EN_v1.0.bps "Verne World (Japan).sfc" "Verne World (English).sfc"
+    flips --apply VerneWorld_EN_v1.1.bps "Verne World (Japan).sfc" "Verne World (English).sfc"
 
 Online patchers:
   Browser-based patchers that support BPS (for example Rom Patcher JS)
@@ -223,6 +225,10 @@ TROUBLESHOOTING
     the game it happened, and a screenshot if possible.
 
 CHANGELOG
+  v1.1
+  - Tighter lower-case j in the dialogue font (no gap before a j).
+  - The Library menu lines now fit inside their panels.
+
   v1.0 (first release)
   - Complete English translation of all story dialogue, the Host Guide /
     Library, location banners, menus, items, key items, equipment,
@@ -235,8 +241,6 @@ CHANGELOG
   - Speaker name plates with proportional spacing and full names.
   - Portraits, colours and name plates change in the same frame when the
     speaker changes (the original could show a wrong face for one frame).
-  - Tighter lower-case j in the dialogue font, and the Library menu lines fit
-    their panels.
 
 CREDITS
   Translation, hacking and tools: RetchERezzed
@@ -251,5 +255,5 @@ CREDITS
 PATCH-ONLY RELEASE: never distribute the original or patched ROM. Share
 this ZIP or the patch file only. Please support the original game.
 
-Build: git 0ef287cf8f4f, tools/build.py
+Build: git 557d3c32984c, tools/build.py
 ```
