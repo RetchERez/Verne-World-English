@@ -257,3 +257,7 @@ this ZIP or the patch file only. Please support the original game.
 
 Build: git 557d3c32984c, tools/build.py
 ```
+
+---
+
+Unofficial fan project. Ownership, reuse and warranty: [legal notice](LEGAL.md)
